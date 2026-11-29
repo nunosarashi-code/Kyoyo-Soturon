@@ -1,0 +1,32 @@
+項目,取得箇所,大学指定原本,Phase 6提出版,最終版,判定,備考
+用紙と向き,document.xml / sectPr/pgSz,11906 × 16838 twip（A4縦）,11906 × 16838 twip（A4縦）,11906 × 16838 twip（A4縦）,一致・維持,縦向きの既定と幅・高さを確認
+上余白,document.xml / sectPr/pgMar @top,1985 twip（35.013 mm）,1984 twip（34.996 mm）,1985 twip（35.013 mm）,原本値に修正,1 twipの差を調整
+下余白,document.xml / sectPr/pgMar @bottom,1701 twip（30.004 mm）,1701 twip（30.004 mm）,1701 twip（30.004 mm）,一致・維持,
+左余白,document.xml / sectPr/pgMar @left,1701 twip（30.004 mm）,1701 twip（30.004 mm）,1701 twip（30.004 mm）,一致・維持,
+右余白,document.xml / sectPr/pgMar @right,1701 twip（30.004 mm）,1701 twip（30.004 mm）,1701 twip（30.004 mm）,一致・維持,段落の右インデントとは別の設定
+とじしろ,document.xml / sectPr/pgMar @gutter,0 twip,0 twip,0 twip,一致・維持,
+ヘッダー位置,document.xml / sectPr/pgMar @header,851 twip（15.011 mm）,850 twip（14.993 mm）,851 twip（15.011 mm）,原本値に修正,1 twipの差を調整
+フッター位置,document.xml / sectPr/pgMar @footer,992 twip（17.498 mm）,850 twip（14.993 mm）,992 twip（17.498 mm）,原本値に修正,142 twipの差を調整
+段組み,document.xml / sectPr/cols,1段・段間隔の設定値425 twip,1段・明示的な設定なし,1段・段間隔の設定値425 twip,原本値に修正,1段のため段間隔は版面に影響しない
+本文の行グリッド,document.xml / sectPr/docGrid,行グリッド360 twip（18 pt）,グリッド指定なし・本文の固定行送り18 pt,行グリッド360 twip・本文の固定行送り18 pt,原本のグリッドを適用,本文と文献項目でグリッドを有効化
+本文の行揃え,styles.xml / Normal および document.xml / pPr/jc,両端揃え（Normal継承）,左揃え,両端揃え,原本値に修正,要旨・本文・付録の通常段落に適用
+本文の段落前後,styles.xml / NormalとdocDefaults および document.xml / pPr/spacing,前後0 pt（既定）,前0 pt・後6 pt,前後0 pt,原本値に修正,
+本文の先頭字下げ,document.xml / pPr/ind,100文字単位（全角1字）・代表値220 twip,100文字単位・220 twip,100文字単位・220 twip,一致・維持,原本の1段落に216 twipの個別設定あり
+本文の右インデント,document.xml / pPr/ind,該当段落に指定なし,4 pt,4 pt,変換再現性のため維持,両端揃えで0 ptにするとPDFで一部の句読点が欠けたため
+本文と参考文献の孤立行防止,styles.xml / Normal および document.xml / pPr/widowControl,オフ,オン,オフ,原本値に修正,
+本文・参考文献の文字サイズと和文書体,styles.xml・theme1.xml・document.xml / rPr,11 pt明朝系（例示はＭＳ Ｐ明朝）,11 pt Noto Serif CJK JP,11 pt Noto Serif CJK JP,指定のサイズ・書体系統を維持,原本は明朝体系統を指定
+本文の英数字書体,theme1.xml と document.xml / rFonts,既定の欧文Century,Times New Roman,Times New Roman,許容の書体を維持,原本は欧文セリフ体を指定
+タイトル・サブタイトルの書式,document.xml / 1・2段落のpPrとrPr,14 ptゴシック系・標準ウェイト・中央,14 ptゴシック系・太字・中央,14 ptゴシック系・標準ウェイト・中央,ウェイトを修正,最終版はNoto Sans CJK JP
+本人情報欄の書式,document.xml / 第3段落のpPrとrPr,12 ptゴシック系・標準ウェイト・中央,12 ptゴシック系・標準ウェイト・中央,12 ptゴシック系・標準ウェイト・中央,指定を維持,Phase 6の本人情報仮入力欄を保持
+冒頭3段落の行送り,document.xml / 1〜3段落のpPr/spacing,24 pt固定,22 pt・22 pt・20 pt固定,24 pt固定,原本値に修正,
+冒頭3段落の前後間隔,document.xml / 1〜3段落のpPr/spacing と styles.xml,前後0 pt（既定）,前0 pt・後4 pt／9 pt／14 pt,前後0 pt,原本値に修正,
+章節見出しの書体,document.xml / rPr および styles.xml,12 ptゴシック系・標準ウェイト,12 ptゴシック系・スタイルの太字,12 ptゴシック系・標準ウェイト,ウェイトを修正,最終版はNoto Sans CJK JP
+見出しの配置と送り,document.xml / pPr および styles.xml,本文スタイルを継承・章節別の規定なし,左揃え・20 pt固定・前9 pt後4 pt（改ページ直後の前は0 pt）,左揃え・20 pt固定・前9 pt後4 pt（改ページ直後の前は0 pt）,既存の章節書式を維持,章節ごとの専用書式の指定はなし
+参考文献の段落書式,document.xml / pPr および styles.xml,両端揃え・段落前後0 pt・字下げなしの例,左揃え・段落後5 pt・字下げなし,両端揃え・段落前後0 pt・字下げなし,整列と間隔を修正,書誌項目や出典リンクは保持
+既定のタブ間隔,settings.xml / defaultTabStop,840 twip（42 pt）,720 twip（36 pt）,840 twip（42 pt）,原本値に修正,目次の右揃えタブは既存値を保持
+句読点の字間,settings.xml / characterSpacingControl,compressPunctuation,doNotCompress,compressPunctuation,原本値に修正,
+テーマの東アジア言語,settings.xml / themeFontLang @eastAsia,ja-JP,属性なし,ja-JP,原本値に修正,本文の文字単位の言語指定も維持
+行番号,document.xml / sectPr/lnNumType,レビュー用は1行ごとに連続・提出時に解除,設定なし,設定なし,提出時の指定どおり,原本の説明に従いレビュー用設定を適用しない
+フッターの頁番号,document.xml と footer XML,フッター本文なし・提出時の頁番号様式指定なし,中央揃えのPAGEフィールド,中央揃えのPAGEフィールド,既存書式を維持,全19頁の番号をPDFで確認
+要旨と目次,原本の説明と document.xml・PDF,任意・本人情報欄の後,1頁目に要旨・2頁目に目次,1頁目に要旨・2頁目に目次,構成を維持,目次24項目のうち2項目のページ番号を更新
+図と表,原本の段落と Word以降の図表データ,図表書式の具体的な例なし,図4点・表3点,図4点・表3点,既存書式と資料を維持,画像データと全表セルを照合・PDFで版面内に収まることを確認
